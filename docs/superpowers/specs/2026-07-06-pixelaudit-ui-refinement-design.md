@@ -1,5 +1,7 @@
 # PixelAudit UI Refinement Design
 
+Approved visual reference: [`docs/design/pixelaudit-ui-approved.png`](../../design/pixelaudit-ui-approved.png)
+
 ## Goal
 
 Refine PixelAudit into an authored, professional visual-QA workbench without changing its analysis pipeline, controls, outputs, or six-image limit.
